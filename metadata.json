@@ -1,0 +1,6 @@
+{
+  "name": "Grade 5 MAPEH Term Examination Portal",
+  "description": "Secure Grade 5 MAPEH Term Examination score portal for subject teachers and class advisers with automated enrollment comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
